@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📰 News Headline Scraper
 
 ## 📌 Project Overview
@@ -69,3 +70,7 @@ stored in headlines.txt.
 ## 👨‍💻 Author
 
 Hrushikesh Anumula
+=======
+# News-Headlines
+News-Headlines
+>>>>>>> 34230637b1407b5ce7e1250d6da28204f74bf8d7
